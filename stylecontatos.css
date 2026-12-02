@@ -1,0 +1,53 @@
+
+p {
+    color: white;
+    font: 1rem Verdana, sans-serif;
+    text-align: left;
+}
+
+legend {
+    font: 1rem Verdana, sans-serif;
+    color: #E64B59;
+    font-weight: bold;
+    padding: 8px;
+}
+
+form {
+    width: 800px;
+    max-width: 100%;
+    margin: 30px auto;
+}
+
+fieldset #sexo {
+    width: 250px;
+    font: 1.3rem Verdana, sans-serif;
+}
+
+fieldset {
+    border: 1.5px solid #1769D2;
+    border-radius: 10px;
+    margin: 20px 0;
+    padding: 20px;
+    background-color: #263650;
+}
+
+input.btn {
+    background-color: #C92335;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    font: 1rem Verdana, sans-serif;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input.btn:hover {
+    background-color: #1769D2;
+    color: white;
+}
+
+fieldset#usuario {
+background: url(IMG/icone.png) no-repeat 95% 95%;
+}

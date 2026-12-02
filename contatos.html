@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="IMG/aranha.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stylecontatos.css">
+    <title>Contatos - Davi</title>
+</head>
+
+<body>
+
+    <header id="menu">
+        <img class="logo" src="IMG/homem.png" alt="Imagem de perfil">
+        <h1>Portfólio e Currículo</h1>
+        <h2>Davi Pereira Marques</h2>
+
+        <nav>
+            <a class="link1" href="index.html">Início</a>
+            <a class="link1" href="curriculo.html">Currículo</a>
+            <a class="link1" href="portfolio.html">Portfólio</a>
+            <a class="link1" href="contatos.html">Contatos</a>
+        </nav>
+    </header>
+
+    <main class="formulario">
+
+        <div class="info01">
+            <h3>Entre em Contato</h3>
+            <p>Preencha os campos abaixo para enviar suas informações.</p>
+        </div>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Identificação do Usuário</legend>
+
+                <p>
+                    <label for="cnome">Nome completo:</label>
+                    <input type="text" name="nome" id="cnome" placeholder="Digite seu nome completo" required>
+                </p>
+
+                <p>
+                    <label for="csenha">Senha:</label>
+                    <input type="password" name="senha" id="csenha" maxlength="8" placeholder="Até 8 dígitos">
+                </p>
+
+                <p>
+                    <label for="cmail">E-mail:</label>
+                    <input type="email" name="email" id="cmail" placeholder="Digite seu e-mail" required>
+                </p>
+
+                <p>
+                    <label>Sexo:</label>
+                    <input type="radio" name="sexo" value="Masculino" required> Masculino
+                    <input type="radio" name="sexo" value="Feminino"> Feminino
+                    <input type="radio" name="sexo" value="Outro"> Outro
+                </p>
+
+                <p>
+                    <label for="cnasc">Data de nascimento:</label>
+                    <input type="date" name="nascimento" id="cnasc">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Endereço do Usuário</legend>
+
+                <p>
+                    <label for="crua">Logradouro:</label>
+                    <input type="text" name="rua" id="crua" placeholder="Rua, Avenida, Travessa...">
+                </p>
+
+                <p>
+                    <label for="cnum">Número:</label>
+                    <input type="number" name="numero" id="cnum" min="0" max="9999">
+                </p>
+
+                <p>
+                    <label for="cestado">Estado:</label>
+                    <select name="estado" id="cestado" required>
+                        <option value="">Selecione um Estado</option>
+                        <option value="AC">Acre</option>
+                        <option value="AL">Alagoas</option>
+                        <option value="AP">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO">Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernambuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Mensagem do Usuário</legend>
+                
+                <p>
+                    <label for="">Mensagem:</label>
+                </p>
+                <p>
+                    <textarea name="msg" id="cmsg" cols="50" rows="10" placeholder="Digite aqui sua mensagem"></textarea>
+                </p>
+            </fieldset>
+
+             <input type="button" value="Enviar" class="btn">
+
+                <input type="reset" value="Limpar" class="btn">
+
+
+            <button class="botao" type="submit">Enviar informações</button>
+
+        </form>
+
+
+    </main>
+
+    <footer>
+        Portfólio - 2026 | Desenvolvido por Davi Pereira Marques
+    </footer>
+
+</body>
+
+</html>
